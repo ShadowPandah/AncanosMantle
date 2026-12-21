@@ -1,0 +1,14 @@
+{
+  "Nickname": "Ancano’s Mantle",
+  "Visibility": "Visible",
+  "OneLineDescription": "Keep Ancano’s College routines and his cloak.",
+  "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "CollegeOfWinterholdImmersive.esp",
+    "Cloaks&Capes.esp"
+  ],
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
